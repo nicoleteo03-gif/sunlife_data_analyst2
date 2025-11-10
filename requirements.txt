@@ -1,0 +1,10 @@
+pdfplumber
+python-docx
+pytesseract
+Pillow
+sentence-transformers
+faiss-cpu
+spacy
+pandas
+tqdm
+regex
